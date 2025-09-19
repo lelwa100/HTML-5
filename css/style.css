@@ -1,0 +1,32 @@
+h1{
+    color:wheat;
+}
+h2{
+    color: rgb(44, 227, 44);
+}
+.h2{
+    color: violet;
+    font-size: xx-large;
+    font-family:'silkscreen',sans-serif;
+    font-family: 'silkscreen explaned'sans-serif
+
+}
+aside{
+    float:left upper;
+    width: 320px;
+    margin-top: 15 px;
+    margin-bottom: 15px;
+    padding: 5px;
+    border: 1px solid rgb(107, 56, 56);  
+    background-color: rgb(109, 104, 104);
+
+}
+body{background-color: blanchedalmond;
+
+}
+
+
+footer{
+    background-color: black;
+    color: white;
+}
